@@ -1,0 +1,52 @@
+## Build results
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Logs
+*.log
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Publish output
+publish/
+
+## Environment files
+appsettings.Development.json
+appsettings.Local.json
+
+## Secrets
+secrets.json
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Test results
+TestResults/
+
+## Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+## Dotnet tools
+.dotnet/
+
+## Entity Framework
+Migrations/*.Designer.cs
